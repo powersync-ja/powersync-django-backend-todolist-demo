@@ -91,7 +91,7 @@ Connections                   ttl     opn     rt1     rt5     p50     p90
 
 2. Update ALLOWED_HOSTS in `todo_list_custom_backend/settings.py` to include your ngrok forwarding address e.g. `http://your_id.ngrok-free.app`, then restart your Django app.
 
-3. Open the [PowerSync Dashboard](https://powersync.journeyapps.com/) and paste the `Forwarding` URL starting with HTTPS into the Credentials tab of your PowerSync instance e.g.
+3. Open the [PowerSync Dashboard](https://dashboard.powersync.com/) and paste the `Forwarding` URL starting with HTTPS into the Credentials tab of your PowerSync instance e.g.
 
 ```
 JWKS URI
